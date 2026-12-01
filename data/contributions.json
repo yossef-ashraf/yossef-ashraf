@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/users/yossef-ashraf/contributions?from=2026-01-01&to=2026-11-30",
-  "asOf": "2026-11-30",
+  "source": "https://github.com/users/yossef-ashraf/contributions?from=2026-01-01&to=2026-12-01",
+  "asOf": "2026-12-01",
   "days": [
     {
       "date": "2026-01-01",
@@ -1671,15 +1671,20 @@
       "date": "2026-11-30",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "level": 0,
+      "count": 0
     }
   ],
   "summary": {
     "total": 431,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "longestStreak": 7,
     "activeDays": 86,
-    "currentStart": "2026-11-29",
-    "currentEnd": "2026-11-29",
+    "currentStart": null,
+    "currentEnd": null,
     "longestEnd": "2026-10-19"
   }
 }
