@@ -215,8 +215,8 @@ export function renderHeader(theme) {
     const y = 72;
     let title = text(x, y, 'Yossef Ashraf', 36, 'var(--ink)', null, 'class="header-name" font-weight="600" letter-spacing="-1"');
     title += text(x, y + 30, '@yossef-ashraf', 12, '#7188a2', null, 'class="header-alias" letter-spacing="1.5"');
-    title += text(x + 126, y + 30, 'Senior Backend PHP / Laravel Engineer', 12, '#748ba3', null, 'class="header-role"');
-    title += text(x, y + 97, 'High-concurrency commerce, ERP sync & fault-tolerant systems.', 12, '#748ba3', null, 'class="header-tagline"');
+    title += text(x + 126, y + 30, 'Software Engineer · Laravel / PHP core', 12, '#748ba3', null, 'class="header-role"');
+    title += text(x, y + 97, 'Commerce platforms, ERP sync & payments. Any stack, AI-assisted.', 12, '#748ba3', null, 'class="header-tagline"');
     for (const [offset, width, color] of [[0, 20, '#aec0d3'], [25, 11, '#c0b5cb'], [41, 6, '#d6b67c']]) {
         title += box(x + offset, y + 115, width, 3, color, 'none', 0);
     }
@@ -233,8 +233,8 @@ export function renderFocus(theme) {
     const h = 80;
     let body = `<path d="M0 .5H${w}M0 ${h - 0.5}H${w}" stroke="var(--line)"/>`;
     const lanes = [
-        ['PHP 8+ & Laravel', 'Octane / Horizon / Clean Domains', '#7e9bb9'],
-        ['Database & Graph', 'MySQL / PostgreSQL / Redis / Neo4j', '#98a597'],
+        ['PHP 8+ & Laravel', 'REST APIs / Queues / Clean Domains', '#7e9bb9'],
+        ['Node.js & Data', 'Express / MySQL / Redis / Neo4j', '#98a597'],
         ['ERP, Payments & DevOps', 'POS Sync / Docker / AWS / Linux', '#aa9fba'],
     ];
     lanes.forEach(([name, detail, color], i) => {

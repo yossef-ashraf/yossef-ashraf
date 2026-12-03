@@ -1,18 +1,18 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="788" alt="Yossef Ashraf · Senior Backend PHP/Laravel Engineer. High-concurrency commerce, ERP sync & fault-tolerant systems.">
+  <img src="assets/header-light.svg" width="788" alt="Yossef Ashraf · Software Engineer, Laravel/PHP core. Commerce platforms, ERP sync and payments. Any stack, AI-assisted.">
 </picture>
 </p>
 
-<p align="center">Architecting <strong>high-concurrency commerce engines</strong>, multi-branch ERP sync &amp; payment systems.</p>
+<p align="center">4+ years shipping complete products: <strong>commerce platforms for 175+ retail branches</strong>, ERP sync, payments and REST APIs.</p>
 
-<p align="center">Currently <strong>Back-End PHP Developer</strong> at <strong>MitchDesigns</strong> — Egypt &amp; GCC.</p>
+<p align="center"><strong>Laravel / PHP</strong> at the core, <strong>Node.js</strong> too, and any other stack with AI-assisted development.<br><strong>Open to work</strong>: full-time or freelance, remote or Egypt &amp; GCC.</p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
-  <img src="assets/focus-light.svg" width="788" alt="PHP 8+ & Laravel: Octane, Horizon, Clean Domains. Database & Graph: MySQL, PostgreSQL, Redis, Neo4j. ERP, Payments & DevOps: POS Sync, Docker, AWS, Linux.">
+  <img src="assets/focus-light.svg" width="788" alt="PHP 8+ & Laravel: REST APIs, queues, clean domains. Node.js & data: Express, MySQL, Redis, Neo4j. ERP, payments & DevOps: POS sync, Docker, AWS, Linux.">
 </picture>
 </p>
 
@@ -67,12 +67,12 @@
 
 ---
 
-<p align="center"><sub>Shipping production backend systems for retail &amp; enterprise commerce.<br>Giza, Egypt.</sub></p>
+<p align="center"><sub>Shipping production systems for retail &amp; enterprise commerce. 30+ live in production.<br>Giza, Egypt.</sub></p>
 
 <p align="center">
   <a href="https://yossef-ashraf.pages.dev/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/yossef-ashraf">LinkedIn</a> ·
-  <a href="https://lh3.googleusercontent.com/d/13neCMNFd_e7ClTtT3RS6zIpkEFtljqOZ">Resume / CV</a> ·
+  <a href="https://www.linkedin.com/in/yossef-ashraf-/">LinkedIn</a> ·
+  <a href="https://yossef-ashraf.pages.dev/Yossef-Ashraf-Senior-Software-Engineer-CV.pdf">Resume / CV</a> ·
   <a href="mailto:yossef.ashraf.dev@gmail.com">Email</a>
 </p>
 
