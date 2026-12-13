@@ -1,18 +1,18 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="788" alt="Yossef Ashraf · Software Engineer, Laravel/PHP core. Commerce platforms, ERP sync and payments. Any stack, AI-assisted.">
+  <img src="assets/header-light.svg" width="788" alt="Yossef Ashraf, software engineer. Laravel and PHP. Online stores, ERP sync and payments.">
 </picture>
 </p>
 
-<p align="center">4+ years shipping complete products: <strong>commerce platforms for 175+ retail branches</strong>, ERP sync, payments and REST APIs.</p>
+<p align="center">I build online stores, web platforms and APIs. The biggest one so far is <strong>online ordering for a brand with 175+ branches</strong>.</p>
 
-<p align="center"><strong>Laravel / PHP</strong> at the core, <strong>Node.js</strong> too, and any other stack with AI-assisted development.<br><strong>Open to work</strong>: full-time or freelance, remote or Egypt &amp; GCC.</p>
+<p align="center">Mostly <strong>Laravel and PHP</strong>, some <strong>Node.js</strong>. I use AI tools for React and Next.js.<br><strong>Open to work</strong>: full-time or freelance, remote or Egypt &amp; GCC.</p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
-  <img src="assets/focus-light.svg" width="788" alt="PHP 8+ & Laravel: REST APIs, queues, clean domains. Node.js & data: Express, MySQL, Redis, Neo4j. ERP, payments & DevOps: POS sync, Docker, AWS, Linux.">
+  <img src="assets/focus-light.svg" width="788" alt="PHP 8+ & Laravel: REST APIs, queues, MySQL. Node.js & data: Express, MySQL, Redis, Neo4j. ERP, payments & DevOps: POS sync, Docker, AWS, Linux.">
 </picture>
 </p>
 
@@ -67,7 +67,7 @@
 
 ---
 
-<p align="center"><sub>Shipping production systems for retail &amp; enterprise commerce. 30+ live in production.<br>Giza, Egypt.</sub></p>
+<p align="center"><sub>4+ years, 30+ live projects.<br>Giza, Egypt.</sub></p>
 
 <p align="center">
   <a href="https://yossef-ashraf.pages.dev/">Portfolio</a> ·
@@ -76,4 +76,3 @@
   <a href="mailto:yossef.ashraf.dev@gmail.com">Email</a>
 </p>
 
-<p align="center"><sub>Architect, benchmark, ship.</sub></p>
