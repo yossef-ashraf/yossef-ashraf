@@ -70,9 +70,9 @@
 <p align="center"><sub>4+ years, 30+ live projects.<br>Giza, Egypt.</sub></p>
 
 <p align="center">
-  <a href="https://yossef-ashraf.pages.dev/">Portfolio</a> ·
+  <a href="https://yossef-ashraf.live/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/yossef-ashraf-/">LinkedIn</a> ·
-  <a href="https://yossef-ashraf.pages.dev/Yossef-Ashraf-Senior-Software-Engineer-CV.pdf">Resume / CV</a> ·
+  <a href="https://yossef-ashraf.live/Yossef-Ashraf-Senior-Software-Engineer-CV.pdf">Resume / CV</a> ·
   <a href="mailto:yossef.ashraf.dev@gmail.com">Email</a>
 </p>
 
